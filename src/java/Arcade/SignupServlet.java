@@ -29,7 +29,7 @@ public class SignupServlet extends HttpServlet {
                 ps.setString(2, password);
                 ps.setString(3, email);
                 ps.executeUpdate();
-                response.sendRedirect("signup.jsp?success=1");
+                response.sendRedirect("mainmenu.jsp?success=1");
             }
 
         } catch (Exception e) {
